@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f8f5f5;
+    padding: 40px;
+}
+.section {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.icon {
+    background-color: #cccc29;
+    width: 150px;
+    height: 150px;
+}
+.qongiroq {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a90c0c;
+}
+.av {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+}
+.av1 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #416cda;
+}
+.sk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-direction: column;
+    position: relative;
+}
+.sk1 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #416cda;
+}
+.on {
+    width: 25px;
+    height: 25px;
+    border: 2px solid #fff;
+    border-radius: 50% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #12d51e;
+    position: absolute;
+    top: 69px;
+    right: 8px;
+}
+.yashil {
+    color: #938f8f;
+}
+.off {
+    width: 25px;
+    height: 25px;
+    border: 2px solid #fff;
+    border-radius: 50% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #938f8f;
+    position: absolute;
+    top: 69px;
+    right: 8px;
+}

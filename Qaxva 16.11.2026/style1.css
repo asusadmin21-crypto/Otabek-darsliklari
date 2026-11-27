@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px;
+}
+
+.section1 {
+    border: 1px solid #dfcece;
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+}
+
+.section2 {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.container {
+    border: 1px solid #3e13c1;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: blue;
+}
+
+.span1 {
+    color: black;
+    background-color: darkgoldenrod;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.belgi {
+    width: 30px;
+    height: 30px;
+    background-color: #4dabf7;
+    color: #ffffff;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 4px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.belgi:hover {
+    background-color: #ffffff;
+    color: #4dabf7;
+}
+
+.section3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.aksiya {
+    color: #f8f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+.batafsil {
+    color: #0f0fcf;
+    background-color: #eeeef1;
+    padding: 8px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.batafsil:hover {
+    background-color: #37c63a;
+    color: white;
+}
+
+.dekabr {
+    color: #ffffff;
+    position: absolute;
+    bottom: 25px;
+    right: 30px;
+}

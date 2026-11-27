@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulyator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="calculator">
+
+    <input type="text" id="display" value="0" readonly>
+
+    <div class="buttons">
+        <button onclick="tozalash()">C</button>
+        <button onclick="foiz()">%</button>
+        <button onclick="tanlash('/')">/</button>
+        <button onclick="tanlash('*')">*</button>
+
+        <button onclick="raqam(7)">7</button>
+        <button onclick="raqam(8)">8</button>
+        <button onclick="raqam(9)">9</button>
+        <button onclick="tanlash('-')">-</button>
+
+        <button onclick="raqam(4)">4</button>
+        <button onclick="raqam(5)">5</button>
+        <button onclick="raqam(6)">6</button>
+        <button onclick="tanlash('+')">+</button>
+
+        <button onclick="raqam(1)">1</button>
+        <button onclick="raqam(2)">2</button>
+        <button onclick="raqam(3)">3</button>
+        <button onclick="hisobla()" class="teng">=</button>
+
+        <button onclick="raqam(0)" class="nol">0</button>
+        <button onclick="vergul()">.</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
