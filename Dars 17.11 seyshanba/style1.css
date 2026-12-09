@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.quti {
+    margin: 20px;
+    background-color: aquamarine;
+    width: 400px;
+    height: 100px;
+    overflow: hidden;
+    border: 1px solid black;
+}
+.quti p{
+    width: 500px;
+    font-size: 14px;
+    transition: 0.3s ease-in-out;
+}
+.quti:hover p{
+    font-size: 20px;
+    cursor: zoom-in;
+}
+.quti2 {
+    margin: 20px;
+    width: 300px;
+    height: 200px;
+    background-color: #d31e1e;
+    border: solid blue;
+    overflow: hidden;
+}
+.quti2 img{
+    width: 300px;
+    transition: 0.3s ease-in-out;
+}
+.quti2:hover img {
+    transform: scale(1.2);
+}

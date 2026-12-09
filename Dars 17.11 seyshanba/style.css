@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    margin: 20px;
+    padding: 50px;
+    height: 900px;
+    background-color: aquamarine;
+}
+.box {
+    margin: 20px;
+    width: 400px;
+    height: 400px;
+    background-color: #d31e1e;
+    /*border: 1px solid black;*/
+    animation: admin 2s linear infinite;
+}
+@keyframes admin {
+    0% {
+        background-color: blue;
+        transform: translateX(0) translateX(0);
+    }
+    25%{
+        background-color: #75d31e;
+        transform: translateX(100px) translateY(0);
+    }
+    50%{
+        background-color: darkgoldenrod;
+        transform: translateY(100px) translateX(100px);
+    }
+    75%{
+        background-color: green;
+        transform: translateX(0) translateY(100px);
+    }
+    100%{
+        background-color: black;
+        /*transform: translateX(0) translateY(0);*/
+    }
+}
