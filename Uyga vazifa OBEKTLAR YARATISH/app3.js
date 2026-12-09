@@ -17,7 +17,7 @@ const karta = {
     }
   },
 };
-karta.sum(600);
+karta.sum(9000000);
 
 function bos() {
   let asosiy = document.getElementById("asosiy");
