@@ -82,3 +82,30 @@ const kitoblar = ['Dunyo adabiyoti','Ona tili','Matematika','Informatika'];
 kitoblar.forEach((narsa,raqam) => {
   console.log((raqam +20) + " - " + narsa)
 })
+
+const dasturchilar = [
+  { ism: 'Azimjon',yosh: 33,},
+  { ism: 'Begzodjon',yosh: 25,},
+  { ism: 'Yigitjon',yosh: 19,},
+  { ism: 'Jaxongir',yosh: 18,},
+  { ism: 'Miraziz',yosh: 15,}
+]
+dasturchilar.forEach((dasturchi, soni) => {
+  console.log((soni + 1) + ". " + dasturchi.ism + " - " + dasturchi.yosh + " yoshda");
+});
+
+const mashina = [
+  { nomi: 'Cobolt', kerak: 'rul', narx: 7800000,},
+  { nomi: 'Mersedes', kerak: 'Balon', narx: 500000,},
+  { nomi: 'Jetur', kerak: 'Kamera', narx: 900000,}
+];
+console.log(mashina);
+mashina.push({ nomi: 'kaptiva', kerak: 'manitor', narx: 8000000 });
+console.log(mashina);
+
+mashina.forEach((sifat, soni) =>{
+  console.log((soni +1) + "."+ sifat.nomi+ " - " + sifat.kerak + " - " + sifat.narx)
+})
+
+const mashinaK = mashina.filter((sifat) => sifat.narx > 45000);
+console.log(mashinaK);
