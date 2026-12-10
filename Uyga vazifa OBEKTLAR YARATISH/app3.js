@@ -56,3 +56,29 @@ mevalar.forEach(function (meva, index) {
 mevalar.forEach((meva, narx) =>{
   console.log((narx +1)+ "-meva:" +meva);
 })
+
+const mashinalar = ['Cobalt','Malibu','Damas'];
+
+mashinalar.forEach((narsa,soni) => {
+  console.log((soni + 1) + ". " + narsa);
+})
+
+const kartalar = ['Uzcart','Humo', 'Visa', 'Vestun']
+kartalar.forEach((nomi,soni)=> {
+  console.log((soni +10 ) + "- karta " + nomi);
+})
+
+const telefonlar = ['Iphone','Samsung','Xiaomi','Nokia'];
+telefonlar.forEach((nomi,soni) => {
+  console.log((soni + 1) + "- telefon " + nomi);
+})
+
+const dasturlar = ['Word','Excel','PowerPoint','Access'];
+dasturlar.forEach((nomi,soni) => {
+  console.log((soni +50) + ".nomi " + nomi)
+});
+
+const kitoblar = ['Dunyo adabiyoti','Ona tili','Matematika','Informatika'];
+kitoblar.forEach((narsa,raqam) => {
+  console.log((raqam +20) + " - " + narsa)
+})
