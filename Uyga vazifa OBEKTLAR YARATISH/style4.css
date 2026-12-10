@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+input {
+    padding: 12px 20px;
+    border: 1px solid #652929;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 15px;
+    color: #251414;
+    background-color: #bbbdd7;
+}
+button{
+    padding: 12px 20px;
+    border: 1px solid #652929;
+    border-radius: 12px;
+    background-color: #7f8cff;
+    color: #fff;
+    cursor: pointer;
+
+}
+.btn{
+    padding: 50px;
+}
