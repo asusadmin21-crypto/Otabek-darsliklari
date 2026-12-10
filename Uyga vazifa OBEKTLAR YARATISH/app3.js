@@ -109,3 +109,15 @@ mashina.forEach((sifat, soni) =>{
 
 const mashinaK = mashina.filter((sifat) => sifat.narx > 45000);
 console.log(mashinaK);
+
+const sifat = mashina.map((btn) => {
+  return {
+    nomi: btn.nomi,
+    narx: btn.narx + 3000,
+  }
+
+} )
+console.log(sifat);
+
+const kerak = mashina.map((btn) => btn.kerak);
+console.log(kerak);
