@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Button vs Div sinovi</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 400px;
+        }
+        /* Ikkalasini tashqi ko'rinishini bir xil qilib qo'yamiz */
+        .soxta-tugma, .haqiqiy-tugma {
+            padding: 12px 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+        }
+        /* Klaviatura (Tab) bilan tanlanganda ramka ko'rinishi uchun */
+        .haqiqiy-tugma:focus {
+            outline: 4px solid #f59e0b;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <input type="text" placeholder="Ismingizni yozing...">
+    <br><br>
+
+    <!-- 1. SOXTA TUGMA (div) -->
+    <div class="soxta-tugma" onclick="alert('Soxta DIV bosildi!')">
+        1. Men DIV man (Soxta tugma)
+    </div>
+    <br>
+
+    <!-- 2. HAQIQIY TUGMA (button type="button") -->
+    <button type="button" class="haqiqiy-tugma" onclick="alert('Haqiqiy BUTTON bosildi!')">
+        2. Men BUTTON man (Haqiqiy tugma)
+    </button>
+    <br><br>
+
+    <!-- 3. ODDIY SUBMIT TUGMA (type yozilmagan) -->
+    <button class="haqiqiy-tugma" style="background-color: #dc2626;">
+        3. Type yozilmagan button (Sahifani yangilaydi)
+    </button>
+</form>
+
+</body>
+</html>

@@ -1,7 +1,7 @@
-const BASE_URL = 'https://jsonplaceholder.typicode.com'
+const BASE_URL = 'https://fakerestapi.azurewebsites.net/api/v1'
 
 const getData = () => {
-    fetch('https://jsonplaceholder.typicode.com/posts')
+    fetch(`${BASE_URL}/Books`)
         .then(response => response.json())
         .then(data => {
             console.log(data)
@@ -9,7 +9,7 @@ const getData = () => {
 }
 
 const getLimit5 = () => {
-    fetch(`${BASE_URL}/posts?_limit=5`)
+    fetch(`${BASE_URL}/Books?_limit=5`)
         .then(response => response.json())
         .then(data => {
             console.log(data)
@@ -27,7 +27,7 @@ const save = () => {
         userId: userNumber,
     }
 
-    fetch(`${BASE_URL}/posts`, {
+    fetch(`${BASE_URL}/Books`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
