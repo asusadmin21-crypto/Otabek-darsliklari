@@ -1,0 +1,6 @@
+faster-whisper>=1.1,<2
+huggingface-hub>=0.21
+numpy>=1.23,<3
+onnxruntime>=1.14
+sounddevice>=0.4.6,<1
+pywin32>=306; sys_platform == "win32"
