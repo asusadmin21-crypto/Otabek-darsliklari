@@ -69,8 +69,20 @@
 //     console.log(mehmonlar[i]);
 // }
 
-for (let i = 0; i < 10; i++){
-    console.log('Azimjon1')
-}
-for ism = [ahror]
+// for (let i = 0; i < 10; i++){
+//     console.log('Azimjon1')
+// }
+// for ism = [ahror]
 
+const natija = [30,32,34,36,39,26,14,78,6]
+
+for (let i = 0; i < natija.length; i++) {
+        console.log('Sizning natijangiz:', natija[i]);
+
+        if (natija[i] === 39) {
+            console.log('Siz 39 ball yoki undan yuqori natija qo\'ldingiz');
+        } else {
+            console.log('Siz 39 balldan past natija qo\'ldingiz');
+            break
+        }
+    }
