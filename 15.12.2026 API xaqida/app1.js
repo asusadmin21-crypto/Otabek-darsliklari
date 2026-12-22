@@ -243,3 +243,48 @@
 //     aismlar.push(ism1)
 // })
 // console.log(aismlar)
+// const user = {
+//     // Bular odamning MA'LUMOTLARI (nimasi bor?)
+//     name: 'Ahror',
+//     age: 24,
+//     email: 'akhrorteacher@gmail.com',
+//     location: "Farg'ona",
+//     lang: ['uzbek', 'russian', 'english'],
+//
+//     // Bular odamning HARAKATLARI (nima qila oladi?)
+//     login: function () {
+//         console.log('Siz bu saytdagi sahifangiznga kirdingiz.')
+//     },
+//     logout: function () {
+//         console.log('Siz bu saytdagi sahifangizni tark etdingiz.')
+//     },
+//     speak: function () {
+//         // Hozircha ichi bo'sh — bu yerga hali buyruq yozilmagan
+//     }
+// }
+//
+// // Harakatlarni ishga tushirish:
+// user.login()
+// user.logout()
+
+// const data = [[1,2,3], 'sariq', [4,5,6], true,false]
+// const data1 = []
+//
+// data.forEach((item) =>{
+//     const result = Array.isArray(item)
+//     if (result){
+//         data1.push(item)
+//     }
+// })
+// console.log(data1)
+
+const piyola = document.querySelector('a')
+console.log(piyola.getAttribute('href'))
+
+piyola.setAttribute('href', 'https://www.youtube.com')
+piyola.textContent = 'Salom YouTube'
+
+const qaxva = document.querySelector('p')
+console.log(qaxva.getAttribute('class'))
+qaxva.setAttribute('class', 'yurtim')
+qaxva.setAttribute('style', 'color: red; font-size: 30px; font-weight: bold; text-align: center;')
