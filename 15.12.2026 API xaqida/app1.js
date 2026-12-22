@@ -231,3 +231,15 @@
 //     return birnarsa
 // }
 // const birnarsa = salom(1994, 'Azimjon')
+// const ismlar = ['Asliddin','Muhammadziyo','Mohlaroyim','Azimjon','Mohichehra']
+// const aismlar = []
+// // for (let i = 0; i < ismlar.length; i++) {
+// //     console.log(ismlar[i])
+// // }
+//
+//
+// ismlar.forEach(function (ism, index) {
+//     const ism1 = ism.charAt(0).toUpperCase() + ism.slice(1).toLowerCase()+ 'zo\'r'
+//     aismlar.push(ism1)
+// })
+// console.log(aismlar)
