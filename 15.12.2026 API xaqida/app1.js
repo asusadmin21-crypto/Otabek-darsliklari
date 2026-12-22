@@ -22,7 +22,6 @@
 // const mehmonlar = ['Asror', 'Javlon','Karim','Asliddin', 'Abdulloh','Ahror']
 
 
-
 // console.log(mehmonlar [0]);
 // let numbers = [1,2,3,4,5,6,7,845]
 //
@@ -74,15 +73,154 @@
 // }
 // for ism = [ahror]
 
-const natija = [30,32,34,36,39,26,14,78,6]
+// const natija = [30,32,34,36,39,26,14,78,6]
+//
+// for (let i = 0; i < natija.length; i++) {
+//         console.log('Sizning natijangiz:', natija[i]);
+//
+//         if (natija[i] === 39) {
+//             console.log('Siz 39 ball yoki undan yuqori natija qo\'ldingiz');
+//         } else {
+//             console.log('Siz 39 balldan past natija qo\'ldingiz');
+//             break
+//         }
+//     }
 
-for (let i = 0; i < natija.length; i++) {
-        console.log('Sizning natijangiz:', natija[i]);
+// const baho = 'G'
+// switch (baho) {
+//     case 'A':
+//         console.log('Siz A toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     case "D":
+//         console.log('Siz D toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     case "B":
+//         console.log('Siz B toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     case "C":
+//         console.log('Siz C toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     case "E":
+//         console.log('Siz E toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     case "F":
+//         console.log('Siz F toifa sertifikatga ega bo\'ldingiz');
+//         break
+//     default:
+//         console.log('Sizda sertifikat yo\'q');
+// }
+// const talaba = 90
+// switch (talaba) {
+//     case 50:
+//         console.log('Siz 50 ball yoki undan yuqori natija qo\'ldingiz');
+//         break
+//     case 40:
+//         console.log('Siz 40 ball bor')
+//         break
+//     case 30:
+//         console.log('Siz 30 ball bor')
+//         break
+//     case 20:
+//         console.log('Siz 20 ball bor')
+//         break
+//     case 90:
+//         console.log('Sizda 90 ball bor')
+//     default:
+//         console.log('Siz umuman ball olaolmadingiz iltimos keyingi yilga harakat qiling');
+// }
+//
+// let ism = 25;
+//
+// if(true) {
+//     let ism = 56
+//     console.log(`Sizning yoshingiz ${ism} ekan`)
+// }
+//   console.log(' tashqarisidagi ism:', ism)
 
-        if (natija[i] === 39) {
-            console.log('Siz 39 ball yoki undan yuqori natija qo\'ldingiz');
-        } else {
-            console.log('Siz 39 balldan past natija qo\'ldingiz');
-            break
-        }
-    }
+// for (let i = 1; i < 100; i++) {
+//     console.log(i++)
+// }
+//  const ism = prompt("Ismingizni kiriting");
+// const yosh = +prompt("Yoshingizni kiriting");
+// const olim =`Assalomu alaykum ${ ism } ${ 2026 - yosh } yilda tug'ilgansiz, ${ yosh * 12 } oy, ${(( yosh * 365 ) /7.toFixed(0)) } hafta, ${ yosh * 365 }kun, ${ yosh*365*24 }soat, ${yosh*365*24*60}daqiqa, ${yosh*365*24*60*60} soniya yashagansiz. 👌`
+//
+// alert(olim)
+
+
+// const ism = prompt('Ism kiriting')
+// const  ismlar = ['Asliddin','Muhammadziyo','Azimjon']
+//
+// if (ismlar.includes(ism)){
+//     alert(`Ha ${ism} bor`)
+// } else {
+//     alert(`Afsus ${ism} yo'q`)
+// }
+
+// const viloyatNomi = prompt('Viloyatni kiriting')
+//
+// switch (viloyatNomi){
+//     case 'Namangan':
+//         alert('Namangan aholisida 5 mln shxslar yashaydi')
+//         break
+//     case 'Toshkent':
+//         alert('Toshkent aholisi 2000ming ta shaxs yashaydi')
+//         break
+//     case 'Samarqand':
+//         alert('Samarqand qadimiy shahar siz borganmisiz')
+//         break
+//     default:
+//         alert(`Hozirda bazamizda ${viloyatNomi} viloyat mavjud emas`)
+// }
+// lupda karra hosil qilish
+// const belgilar = prompt('Nimadir yozing')
+//
+// let meyor = 25
+//
+// if (belgilar.length > meyor){
+//     alert(` Siz ${meyor} kiritishingiz mumkin, lekin hozirda siz hovliqib ${belgilar.length} ta belgi kiritdingiz, ${belgilar.length - meyor} ta ko'p`)
+// }else {
+//     alert(` Siz ${meyor} kiritishingiz mumkin, va hozirda siz hovliqib ${belgilar.length} ta belgi kiritdingiz, Yana ${belgilar.length - meyor} ta belgi kiritishingiz mumkin`)
+// }
+
+// function salom (){
+//     console.log('Salom blue')
+// }
+// salom()
+// salom()
+// salom()
+//
+// const salom1  = function (){
+//     console.log('Salom grey')
+// }
+//
+// salom1()
+// salom1()
+// salom1()
+//
+// const salom2 = () => {
+//     console.log('Salom Bolalar')
+// }
+// salom2()
+// salom2()
+// salom2()
+//
+// const hello = function (name,son = 'kech'){
+//     console.log(`Hayirli ${son} ${name} `)
+// }
+// hello('Azimjon','tong')
+
+// const man = function (java){
+//     return 3.14 * java ** 2
+// }
+// const a = man(5)
+//
+// const sud = (maxsulot, foiz) => {
+//     let total = 0
+//
+//     for (let i = 0; i < maxsulot.length; i++){
+//         total += maxsulot[i] + maxsulot[i] * foiz
+//     }
+//     return total
+// }
+// const daryo = sud([100,200,300], 0.2)
+// console.log(daryo)
