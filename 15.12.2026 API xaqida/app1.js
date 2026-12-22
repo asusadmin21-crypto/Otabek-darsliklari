@@ -224,3 +224,10 @@
 // }
 // const daryo = sud([100,200,300], 0.2)
 // console.log(daryo)
+
+// function salom (yosh, ism){
+//     const birnarsa = 2026-yosh
+//     console.log(`${ism} siz ${birnarsa} yoshga kirdingiz`)
+//     return birnarsa
+// }
+// const birnarsa = salom(1994, 'Azimjon')
