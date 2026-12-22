@@ -288,3 +288,10 @@ const qaxva = document.querySelector('p')
 console.log(qaxva.getAttribute('class'))
 qaxva.setAttribute('class', 'yurtim')
 qaxva.setAttribute('style', 'color: red; font-size: 30px; font-weight: bold; text-align: center;')
+
+
+
+const choy1 = document.querySelector('h1')
+console.log(choy1.getAttribute('class'))
+choy1.setAttribute('class', 'choyIch')
+choy1.setAttribute('style', 'color: blue; font-size: 50px; font-weight: bold; text-align: center;')
