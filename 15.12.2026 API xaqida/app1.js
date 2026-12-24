@@ -278,20 +278,49 @@
 // })
 // console.log(data1)
 
-const piyola = document.querySelector('a')
-console.log(piyola.getAttribute('href'))
+// const piyola = document.querySelector('a')
+// console.log(piyola.getAttribute('href'))
+//
+// piyola.setAttribute('href', 'https://www.youtube.com')
+// piyola.textContent = 'Salom YouTube'
+//
+// const qaxva = document.querySelector('p')
+// console.log(qaxva.getAttribute('class'))
+// qaxva.setAttribute('class', 'yurtim')
+// qaxva.setAttribute('style', 'color: red; font-size: 30px; font-weight: bold; text-align: center;')
+//
+//
+//
+// const choy1 = document.querySelector('h1')
+// console.log(choy1.getAttribute('class'))
+// choy1.setAttribute('class', 'choyIch')
+// choy1.setAttribute('style', 'color: blue; font-size: 50px; font-weight: bold; text-align: center;')
+//
+//
+// const rang = document.querySelector('h1')
+// rang.style.color = '#251414'
+//
+// const rang1 = document.querySelector('p')
+// rang1.style.color = '#251414'
+// const rang2 = document.querySelector('a');
+// console.log(rang2.getAttribute('class'))
+// rang2.setAttribute('class', 'link')
+// rang2.setAttribute('style', 'color: green; font-size: 30px; font-weight: bold; text-align: center;')
 
-piyola.setAttribute('href', 'https://www.youtube.com')
-piyola.textContent = 'Salom YouTube'
-
-const qaxva = document.querySelector('p')
-console.log(qaxva.getAttribute('class'))
-qaxva.setAttribute('class', 'yurtim')
-qaxva.setAttribute('style', 'color: red; font-size: 30px; font-weight: bold; text-align: center;')
-
-
-
-const choy1 = document.querySelector('h1')
-console.log(choy1.getAttribute('class'))
-choy1.setAttribute('class', 'choyIch')
-choy1.setAttribute('style', 'color: blue; font-size: 50px; font-weight: bold; text-align: center;')
+// const choy = document.querySelector('h1')
+// choy.style.color = 'blue'
+// choy.style.fontSize = '50px'
+// choy.style.fontWeight = 'bold'
+// choy.style.textAlign = 'center'
+//
+// const choy1 = document.querySelector('p')
+// choy1.style.color = 'red'
+// choy1.style.fontSize = '30px'
+// choy1.style.fontWeight = 'bold'
+// choy1.style.textAlign = 'center'
+//
+// const choy2 = document.querySelector('a')
+// choy2.style.color = 'green'
+// choy2.style.fontSize = '30px'
+// choy2.style.fontWeight = 'bold'
+// choy2.style.textAlign = 'center'
