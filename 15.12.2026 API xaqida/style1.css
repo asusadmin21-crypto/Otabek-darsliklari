@@ -1,0 +1,43 @@
+/* Umumiy sahifa sozlamalari */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Sarlavha */
+h1 {
+    color: #333;
+}
+
+/* Ro'yxat (nuqtalarini olib tashlaymiz) */
+ul {
+    list-style-type: none;
+    padding: 0;
+    max-width: 400px; /* Kengligini rasmdagidek ixcham qilamiz */
+}
+
+/* Har bir <li> elementi (binafsha rangli qutichalar) */
+li {
+    background-color: #a64ca6; /* Binafsha rang */
+    color: white;              /* Oq yozuv */
+    padding: 15px 20px;        /* Ichki bo'shliq */
+    margin-bottom: 12px;       /* Qutichalar orasidagi masofa */
+    font-size: 18px;
+}
+
+/* Tugma (ko'k rangli, o'rtaroqda joylashgan) */
+#btn {
+    background-color: #3b4ef5; /* Ko'k rang */
+    color: white;              /* Oq yozuv */
+    border: none;              /* Chegarasiz */
+    padding: 10px 25px;        /* Ichki bo'shliq */
+    font-size: 16px;
+    text-transform: uppercase; /* Hamma harflarini katta qiladi (CLICK ME) */
+    cursor: pointer;           /* Sichqoncha kelganda qo'lcha chiqadi */
+    margin-left: 110px;        /* O'rtaroqqa surish uchun */
+}
+
+/* Tugmaga sichqoncha kelganda biroz to'qlashadi */
+#btn:hover {
+    background-color: #2939c7;
+}

@@ -324,3 +324,118 @@
 // choy2.style.fontSize = '30px'
 // choy2.style.fontWeight = 'bold'
 // choy2.style.textAlign = 'center'
+
+// const choy = document.querySelector('p')
+// choy.classList.add('text')
+// choy.classList.remove('text')
+// choy.classList.add('textlist')
+
+
+// const olov = document.querySelectorAll('p')
+// olov.forEach((item) => {
+//     if (item.textContent.includes('kaltak')) {
+//         item.classList.add('kaltak')
+//     }
+//
+//     if (item.textContent.includes('sum')) {
+//         item.classList.add('sum')
+//     }
+//
+// })
+//
+// const olov1 = document.querySelector('h1')
+// olov1.classList.toggle('textlist')
+// olov1.classList.toggle('textlist')
+
+// const article = document.querySelector('article')
+//
+// console.log(article.children)
+//
+// Array.from(article.children).forEach((child ) => {
+//     child.classList.add('textlist')
+//
+// })
+
+// const mahalla = document.querySelector('h2')
+// console.log(mahalla.parentElement)
+// console.log(mahalla.nextElementSibling)
+// console.log(mahalla.previousElementSibling)
+// console.log(mahalla.nextElementSibling.nextElementSibling)
+// // console.log(mahalla.previousElementSibling.previousElementSibling)
+// console.log(mahalla.nextElementSibling.nextElementSibling.nextElementSibling)
+// console.log(mahalla.parentElement.parentElement)
+//
+// console.log(mahalla.nextElementSibling.parentElement.children)
+
+// const button = document.querySelector('button')
+// button.addEventListener('click', () => {
+//     console.log('Button bosildi')
+// })
+//
+// const kerak = document.querySelectorAll('li')
+// kerak.forEach((item) => {
+//     item.addEventListener('click', () => {
+//         console.log(`Siz ${item.textContent} ni bosdingiz`)
+//     })
+// })
+//
+// const input = document.querySelector('input')
+// input.addEventListener('input', (event) => {
+//     console.log(`Siz ${event.target.value} ni yozdingiz`)
+// })
+
+//
+// const form = document.querySelector('form')
+// form.addEventListener('submit', (event) => {
+//     event.preventDefault()
+//     const input = document.querySelector('input')
+//     console.log(`Siz ${input.value} ni yozdingiz va submit qildingiz`)
+// })
+
+// const button = document.querySelectorAll('li')
+//
+// button.forEach((item) => {
+//     item.addEventListener('click', () => {
+//         console.log('Siz birnimani bilmay bosdingiz')
+//     })
+// })
+
+const set = document.querySelectorAll('li')
+set.forEach((set) => {
+    set.addEventListener('click', () => {
+        console.log(`Siz ${set.textContent} ni bosdingiz`)
+    })
+})
+ul.addEventListener('click', (event) => {
+    if (event.target.tagName === 'LI') {
+        console.log(`Siz ${event.target.textContent} ni bosdingiz`)
+    }
+})
+
+// const savol = document.querySelectorAll('li')
+// savol.forEach((savol) => {
+//     savol.addEventListener('click', (e) => {
+//         console.log('Siz adashmadingizmi yoldan')
+//         e.stopPropagation()
+//     })
+// })
+//
+// ul.addEventListener('click', (event) => {
+//     console.log('Siz bosmanng jonga tegdingiz')
+// })
+
+
+// const items = document.querySelectorAll('li')
+//
+// items.forEach((item) => {
+//     item.addEventListener('click', (e) => {
+//         // e.target.remove()
+//         console.log('CLICKED LI')
+//         // e.stopPropagation()
+//     })
+// })
+//
+// ul.addEventListener('click', () => {
+//     console.log('CLICKED UL')
+// })
+
